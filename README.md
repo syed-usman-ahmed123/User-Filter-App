@@ -30,7 +30,7 @@ https://usmanuserfilterapp.netlify.app/
 ## Screenshots
 
 ### Desktop View
-![Desktop Screenshot](screenshots/desktop.png)
+![Desktop Screenshot](/screenshoots/desktop.png)
 
 ### Mobile View
-![Mobile Screenshot](screenshots/mobile.png)
+![Mobile Screenshot](/screenshoots/mobile.png)
