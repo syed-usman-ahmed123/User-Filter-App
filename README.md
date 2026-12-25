@@ -24,4 +24,13 @@ A responsive User Filter application built using HTML, CSS, and JavaScript.
 Syed Usman Ahmed
 
 ## Live Demo
-[Add your live project link here]
+https://usmanuserfilterapp.netlify.app/
+
+
+## Screenshots
+
+### Desktop View
+![Desktop Screenshot](screenshots/desktop.png)
+
+### Mobile View
+![Mobile Screenshot](screenshots/mobile.png)
